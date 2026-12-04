@@ -1,0 +1,1143 @@
+{
+  "meta": {
+    "title": "Laptop Doktoru | Istanbul'da Laptop Tamiri ve Bakımı",
+    "description": "Laptop Doktoru ile laptop arızalarına hızlı ve güvenilir tamir çözümü. Ekran, batarya ve klavye değişimi, anakart tamiri, fan temizliği. Istanbul Hadımköy'de, haftanın 7 günü.",
+    "locale": "tr_TR"
+  },
+  "topbar": {
+    "notice": "Haftanın 7 günü açığız",
+    "hours": "Her gün 09:00 - 19:00"
+  },
+  "nav": {
+    "emergency": "Acil Arızalar",
+    "repairs": "Tamir ve Değişim",
+    "renovations": "Bakım",
+    "landlords": "Bireysel",
+    "commercial": "Kurumsal",
+    "about": "Hakkımızda",
+    "allTrades": "Tüm Hizmetler",
+    "openMenu": "Menüyü aç",
+    "primary": "Birincil"
+  },
+  "promo": {
+    "strong": "Laptopunuz yavaşladı mı?",
+    "text": "Fan temizliği ve bakım için bize uğrayın"
+  },
+  "actions": {
+    "call": "Bizi arayın",
+    "booking": "Servis kaydı oluştur",
+    "viewServices": "Tüm hizmetlerimizi görüntüleyin",
+    "readArticle": "Yazıyı Oku",
+    "viewAllArticles": "Tüm yazıları görüntüle",
+    "subscribe": "Abone ol",
+    "contact": "Bize ulaşın",
+    "backHome": "Ana sayfaya geri dön",
+    "sendRequest": "İstek gönder",
+    "whatsapp": "WhatsApp"
+  },
+  "hero": {
+    "title": "Laptop Doktoru.\nIstanbul için burada.",
+    "text": "Ekran, batarya, klavye, anakart ve fan. Laptop arızalarının hepsi tek yerde.",
+    "image": "/repair/hero-desktop.webp",
+    "mobileImage": "/repair/hero-mobile.webp",
+    "formLabel": "Şu konuda yardım istiyorum",
+    "formValue": "ekran değişimi",
+    "formCta": "Servis kaydı oluştur",
+    "features": [
+      {
+        "label": "Haftanın 7 Günü Açık"
+      },
+      {
+        "label": "Telefonda Arıza Danışma"
+      },
+      {
+        "label": "Tüm İşlemler Tek Yerde"
+      },
+      {
+        "label": "Istanbul Hadımköy'de"
+      }
+    ]
+  },
+  "services": {
+    "label": "HİZMETLERİMİZ",
+    "title": "Laptopunuz için tek adres",
+    "intro": "Kırık ekrandan tutun anakart arızasına kadar, laptopunuzun ihtiyaç duyduğu her işlem için tek ekip.",
+    "explore": "İncele",
+    "empty": "Aradığınız hizmeti göremiyor musunuz?",
+    "emptyCta": "Tüm hizmetlerimizi görüntüleyin",
+    "badge": "Hizmet",
+    "whatWeDo": "ne yapıyoruz",
+    "whatToExpect": "Ne beklenebilir?",
+    "bookTitle": "Servis kaydı oluşturun",
+    "bookText": "Laptopunuzdaki sorunu bize anlatın; uygun gün ve saati birlikte belirleyelim."
+  },
+  "emergency": {
+    "title": "Laptopunuz açılmıyorsa\nbize ulaşın",
+    "text": "Arızayı telefonda anlatın, ne yapılacağını birlikte konuşalım.",
+    "textStrong": "dakikalar içinde kaydınızı oluşturun.",
+    "image": "/repair/cta-van.webp",
+    "imageAlt": "Atölyede tamir bekleyen bir laptop"
+  },
+  "testimonials": {
+    "label": "YORUMLAR",
+    "title": "Müşterilerimizin söyledikleri...",
+    "intro": "Gerçek insanlar, gerçek yorumlar. olmaktan gurur duyuyoruz",
+    "introStrong": "Mükemmel olarak değerlendirildi",
+    "introAfter": "Trustpilot'taki müşterilerimiz tarafından.",
+    "items": []
+  },
+  "stats": {
+    "title": "Süreç nasıl işliyor?",
+    "items": [
+      {
+        "value": "7 gün",
+        "text": "Haftanın her günü açığız, laptopunuzu bırakabilirsiniz.",
+        "image": "/repair/stats-tools.webp"
+      },
+      {
+        "value": "5 hizmet",
+        "text": "Ekran, batarya, klavye, anakart ve fan işlemleri tek yerde.",
+        "image": "/repair/stats-van.webp"
+      },
+      {
+        "value": "4 adım",
+        "text": "Arıza tespiti, onay, tamir ve teslim. Her adımda haber veriyoruz.",
+        "image": "/repair/stats-engineer.webp"
+      }
+    ],
+    "accreditations": [
+      {
+        "name": "EKRAN",
+        "note": "Değişim"
+      },
+      {
+        "name": "BATARYA",
+        "note": "Değişim"
+      },
+      {
+        "name": "KLAVYE",
+        "note": "Değişim"
+      },
+      {
+        "name": "ANAKART",
+        "note": "Tamir"
+      },
+      {
+        "name": "FAN",
+        "note": "Temizlik"
+      },
+      {
+        "name": "DANIŞMA",
+        "note": "Telefonla"
+      }
+    ]
+  },
+  "locations": {
+    "wordmark": "Istanbul için\ntasımadık",
+    "title": "Hizmet verdiğimiz bölge",
+    "text": "Bölgenizde miyiz diye merak mı ediyorsunuz? Bölgenizi yazın veya",
+    "linkLabel": "bize ulaşın",
+    "linkHref": "/locations/",
+    "placeholder": "Bölgenizi yazın",
+    "cta": "Ara",
+    "image": "/repair/london-van.webp",
+    "imageAlt": "Atölye önünde laptop taşıyan bir müşteri",
+    "badge": "Hizmet bölgesi",
+    "intro": "Hadımköy ve çevresindeki müşterilerimize hizmet veriyoruz. Bölgenizi seçerek yol tarifini ve en sık yaptığımız işlemleri görebilirsiniz.",
+    "areas": "Hizmet alanları",
+    "servicesIn": "{place} bölgesinde sunduğumuz hizmetler",
+    "whereWeOffer": "{service} hizmetini nerede veriyoruz?",
+    "faq": "Sık sorulan sorular",
+    "directions": "Yol tarifi ve yerel bilgiler",
+    "all": "Tüm alanları görüntüle",
+    "postcode": "Bölgenizi yazın",
+    "search": "Ara",
+    "bandTitle": "Hadımköy ve çevresine hizmet veriyoruz"
+  },
+  "why": {
+    "eyebrow": "NEDEN LAPTOP DOKTORU?",
+    "title": "Laptopunuz emin ellerde",
+    "items": [
+      {
+        "title": "Haftanın 7 Günü",
+        "text": "Her gün açığız, laptopunuzu bırakmak için uygun bir gün seçebilirsiniz.",
+        "image": "/repair/why-247.webp"
+      },
+      {
+        "title": "Önce Arıza Tespiti",
+        "text": "Tamire başlamadan önce sorunu tespit edip size anlatıyoruz.",
+        "image": "/repair/why-response.webp"
+      },
+      {
+        "title": "Değişen Parçayı Gösteririz",
+        "text": "Hangi parçanın değiştiğini size gösterir, eskisini geri veririz.",
+        "image": "/repair/why-experience.webp"
+      },
+      {
+        "title": "İşlem Öncesi Onay",
+        "text": "Yapılacak işlemi ve tutarı konuşmadan laptopunuza dokunmayız.",
+        "image": "/repair/why-prices.webp"
+      }
+    ]
+  },
+  "offer": {
+    "title": "Fan temizliği zamanı geldi mi?",
+    "text": "Laptopunuz ısınıyor veya ses yapıyorsa fan temizliği için bize uğrayın.",
+    "note": "İşlem kapsamı laptopa göre değişir.",
+    "cta": "BİLGİ ALIN",
+    "badgeTop": "HIZLI",
+    "badgeBig": "TAMİR",
+    "badgeBottom": "SERVİS",
+    "image": "/repair/offer-bathroom.webp",
+    "imageAlt": "Açılıp temizlenen bir laptop fanı"
+  },
+  "blog": {
+    "title": "Son yazılar ve ipuçları",
+    "text": "Laptopunuzla ilgili tavsiye mi arıyorsunuz? Bakım ipuçlarımızı okuyun ve Laptop Doktoru ile güncel kalın.",
+    "cta": "Tüm yazıları görüntüle",
+    "read": "Yazıyı Oku",
+    "readTime": "dk okuma",
+    "empty": "Henüz yazı yok."
+  },
+  "finalCta": {
+    "title": "Haftanın 7 günü yanınızdayız",
+    "text": "Laptop arızanız için bize ulaşın, birlikte çözelim. Şimdi arayın",
+    "textStrong": "dakikalar içinde servis kaydı oluşturun.",
+    "image": "/repair/cta-help.webp",
+    "imageAlt": "Telefonda laptop arızası dinleyen bir çalışan"
+  },
+  "contact": {
+    "label": "İLETİŞİM",
+    "title": "Servis kaydı oluşturun",
+    "intro": "Laptopunuzdaki sorunu bize anlatın. Her gün açığız, uygun gün ve saati birlikte belirleriz.",
+    "form": {
+      "name": "Adınız",
+      "phone": "Telefon numarası",
+      "email": "E-posta adresi",
+      "postcode": "Bölgeniz",
+      "service": "Hangi konuda yardıma ihtiyacınız var?",
+      "message": "Bize biraz daha fazlasını anlat",
+      "submit": "İstek gönder",
+      "note": "Bu ayrıntıları yalnızca servis kaydınızı düzenlemek için kullanırız."
+    },
+    "details": [
+      {
+        "label": "Telefon",
+        "value": "Numaranızı bırakın, sizi arayalım"
+      },
+      {
+        "label": "E-posta",
+        "value": "Formu doldurun, size dönelim"
+      },
+      {
+        "label": "Atölye",
+        "value": "Istanbul Hadımköy"
+      },
+      {
+        "label": "Saatler",
+        "value": "Haftanın 7 günü"
+      }
+    ]
+  },
+  "about": {
+    "label": "HAKKIMIZDA",
+    "title": "Hadımköy'de laptop tamiri",
+    "intro": "Hadımköy'de laptop arızalarına hızlı ve güvenilir tamir çözümü sunuyoruz. Cihazınızı getirin, arızayı tespit edelim, onayınızı alıp tamir edelim ve çalışır halde teslim edelim.",
+    "image": "/repair/why-247.webp",
+    "imageAlt": "Hadımköy atölyesinde laptop tamiri",
+    "values": [
+      {
+        "title": "Tek atölyede tüm tamir",
+        "text": "Ekran, batarya, klavye, anakart ve fan işleri tek çatı altında; kimse tek bir arıza için üç ayrı yere gitmek zorunda kalmıyor."
+      },
+      {
+        "title": "Başlamadan önce fiyat",
+        "text": "Arızayı tespit eder, ücreti önceden söyleriz; teslimde de aynı tutarı görürsünüz. Sürpriz ek yok."
+      },
+      {
+        "title": "Temiz, düzenli, saygılı",
+        "text": "Cihazınızı düzenli bir tezgahta açıyor, sökülen parçaları ayırıp teslimde eksiksiz veriyoruz."
+      }
+    ],
+    "numbers": [
+      {
+        "value": "5",
+        "text": "Sunulan tamir hizmeti"
+      },
+      {
+        "value": "4",
+        "text": "Arıza tespit adımı"
+      },
+      {
+        "value": "7",
+        "text": "Haftanın her günü ulaşım"
+      },
+      {
+        "value": "1",
+        "text": "Randevuyla teslim"
+      }
+    ]
+  },
+  "pages": {
+    "services": {
+      "label": "HİZMETLERİMİZ",
+      "title": "Tüm tamirler tek çatı altında",
+      "intro": "Her işi kendi atölyemizde, kendi elimizle yapıyoruz. Neyin kapsam dahilinde olduğunu, ne kadar süreceğini ve maliyetini görmek için bir hizmet seçin."
+    },
+    "blog": {
+      "label": "HABER",
+      "title": "Haberler ve güncellemeler",
+      "intro": "Laptop bakımı ve arıza önleme üzerine kısa notlar."
+    },
+    "about": {
+      "label": "HAKKIMIZDA",
+      "title": "Laptop Doktoru Hakkında",
+      "intro": "Hadımköy'de laptop tamiri üzerine kurulu bir atölye."
+    },
+    "contact": {
+      "label": "İLETİŞİM",
+      "title": "Bize ulaşın",
+      "intro": "Arayın, e-posta gönderin veya formu doldurun; en kısa sürede size dönüş yapalım."
+    },
+    "search": {
+      "label": "ARA",
+      "title": "Ara",
+      "intro": "Bir hizmet, bir not veya bir sayfa bulun."
+    },
+    "locations": {
+      "label": "HİZMET ALANLARI",
+      "title": "Hizmet verdiğimiz alanlar",
+      "intro": "Hadımköy ve çevresine yakın atölye."
+    }
+  },
+  "footer": {
+    "newsletterTitle": "Haberler, güncellemeler ve kampanyalar için kaydolun",
+    "emailPlaceholder": "E-posta adresi",
+    "subscribe": "Abone ol",
+    "address": "Laptop Doktoru\nHadımköy\nİstanbul",
+    "columns": [
+      {
+        "title": "Sık Gelen Arızalar",
+        "links": [
+          {
+            "label": "Ekran değişimi",
+            "href": "/services/plumbing/"
+          },
+          {
+            "label": "Batarya değişimi",
+            "href": "/services/drains/"
+          },
+          {
+            "label": "Klavye değişimi",
+            "href": "/services/heating/"
+          },
+          {
+            "label": "Anakart tamiri",
+            "href": "/services/heating/"
+          },
+          {
+            "label": "Fan temizliği",
+            "href": "/services/roofing/"
+          },
+          {
+            "label": "Tüm hizmetler",
+            "href": "/services/"
+          }
+        ]
+      },
+      {
+        "title": "Hizmetlerimiz",
+        "links": [
+          {
+            "label": "Ekran değişimi",
+            "href": "/services/plumbing/"
+          },
+          {
+            "label": "Batarya değişimi",
+            "href": "/services/heating/"
+          },
+          {
+            "label": "Klavye değişimi",
+            "href": "/services/electrics/"
+          },
+          {
+            "label": "Anakart tamiri",
+            "href": "/services/drains/"
+          },
+          {
+            "label": "Fan temizliği",
+            "href": "/services/carpentry/"
+          },
+          {
+            "label": "Ekran panel tamiri",
+            "href": "/services/roofing/"
+          },
+          {
+            "label": "Batarya soketi kontrolü",
+            "href": "/services/appliances/"
+          },
+          {
+            "label": "Tuş takımı değişimi",
+            "href": "/services/air-conditioning/"
+          },
+          {
+            "label": "Anakart arıza tespiti",
+            "href": "/services/building/"
+          },
+          {
+            "label": "Fan ve termal bakım",
+            "href": "/services/handyman/"
+          },
+          {
+            "label": "Tüm hizmetler",
+            "href": "/services/pest-control/"
+          }
+        ]
+      },
+      {
+        "title": "Faydalı Bağlantılar",
+        "links": [
+          {
+            "label": "Bize Ulaşın",
+            "href": "/contact/"
+          },
+          {
+            "label": "Hakkımızda",
+            "href": "/about/"
+          },
+          {
+            "label": "Haberler ve Güncellemeler",
+            "href": "/blog/"
+          },
+          {
+            "label": "Kariyer",
+            "href": "/about/"
+          },
+          {
+            "label": "Fiyat Bilgisi",
+            "href": "/contact/"
+          },
+          {
+            "label": "Müşteri Hizmetleri",
+            "href": "/contact/"
+          },
+          {
+            "label": "Konumlar",
+            "href": "/locations/"
+          },
+          {
+            "label": "Tüm Hizmetler",
+            "href": "/services/"
+          }
+        ]
+      }
+    ],
+    "rights": "Tüm Hakları Saklıdır.",
+    "company": "Hadımköy, İstanbul",
+    "network": "Laptop Doktoru"
+  },
+  "notFound": {
+    "title": "Bu sayfa bulunamadı",
+    "text": "Aradığınız sayfa burada değil. Taşınmış olabilir veya bağlantı güncelliğini kaybetmiş olabilir.",
+    "home": "Ana sayfaya geri dön"
+  },
+  "mega": {
+    "emergency": {
+      "title": "Laptopunuzda acil bir sorun mu var?",
+      "text": "Daha fazla hasarı önlemek için hemen arayın. Arızayı tek bir yerde değerlendirip kısa sürede çözüm sunmayı hedefliyoruz.",
+      "callLabel": "Acil Durumda Bizi Arayın",
+      "image": "/repair/cta-help.webp",
+      "imageAlt": "Laptop Doktoru ile iletişim",
+      "items": [
+        {
+          "label": "Ekran kırıldı",
+          "href": "/services/plumbing/",
+          "icon": "lucide:droplets"
+        },
+        {
+          "label": "Batarya şişti",
+          "href": "/services/heating/",
+          "icon": "lucide:flame"
+        },
+        {
+          "label": "Tuşlar çalışmıyor",
+          "href": "/services/heating/",
+          "icon": "lucide:thermometer"
+        },
+        {
+          "label": "Anakart arızası",
+          "href": "/services/electrics/",
+          "icon": "lucide:zap"
+        },
+        {
+          "label": "Fan sesi ve ısınma",
+          "href": "/services/drains/",
+          "icon": "lucide:waves"
+        },
+        {
+          "label": "Görüntü yok",
+          "href": "/services/roofing/",
+          "icon": "lucide:home"
+        },
+        {
+          "label": "Şarj olmuyor",
+          "href": "/services/pest-control/",
+          "icon": "lucide:bug"
+        }
+      ]
+    },
+    "repairs": {
+      "label": "TEMEL ONARIMLAR",
+      "cta": "Bize ulaşın",
+      "services": [
+        {
+          "title": "Ekran değişimi",
+          "href": "/services/plumbing/",
+          "image": "/repair/service-plumbing.webp",
+          "subs": [
+            {
+              "label": "Çatlak ekran onarımı",
+              "href": "/services/plumbing/"
+            },
+            {
+              "label": "Kırık panel değişimi",
+              "href": "/services/plumbing/"
+            },
+            {
+              "label": "Ölü piksel kontrolü",
+              "href": "/services/plumbing/"
+            },
+            {
+              "label": "Ekran titremesi",
+              "href": "/services/plumbing/"
+            },
+            {
+              "label": "Görüntü gelmemesi",
+              "href": "/services/plumbing/"
+            },
+            {
+              "label": "Ekran kablosu değişimi",
+              "href": "/services/plumbing/"
+            },
+            {
+              "label": "Dokunmatik ekran sorunu",
+              "href": "/services/plumbing/"
+            },
+            {
+              "label": "Parlaklık ayarı sorunu",
+              "href": "/services/plumbing/"
+            },
+            {
+              "label": "Ekran çerçevesi onarımı",
+              "href": "/services/plumbing/"
+            }
+          ]
+        },
+        {
+          "title": "Batarya değişimi",
+          "href": "/services/heating/",
+          "image": "/repair/service-heating.webp",
+          "subs": [
+            {
+              "label": "Şarj tutmayan batarya",
+              "href": "/services/heating/"
+            },
+            {
+              "label": "Batarya şişmesi",
+              "href": "/services/heating/"
+            },
+            {
+              "label": "Ani kapanma",
+              "href": "/services/heating/"
+            },
+            {
+              "label": "Pil ömrü kısalığı",
+              "href": "/services/heating/"
+            },
+            {
+              "label": "Şarj göstergesi sorunu",
+              "href": "/services/heating/"
+            },
+            {
+              "label": "Batarya bağlantısı kontrolü",
+              "href": "/services/heating/"
+            }
+          ]
+        },
+        {
+          "title": "Klavye değişimi",
+          "href": "/services/electrics/",
+          "image": "/repair/service-electrics.webp",
+          "subs": [
+            {
+              "label": "Çalışmayan tuşlar",
+              "href": "/services/electrics/"
+            },
+            {
+              "label": "Tuş takımı değişimi",
+              "href": "/services/electrics/"
+            },
+            {
+              "label": "Klavye sıvı teması",
+              "href": "/services/electrics/"
+            },
+            {
+              "label": "Tuş basmama",
+              "href": "/services/electrics/"
+            },
+            {
+              "label": "Klavye aydınlatması",
+              "href": "/services/electrics/"
+            },
+            {
+              "label": "Klavye kablosu kontrolü",
+              "href": "/services/electrics/"
+            }
+          ]
+        },
+        {
+          "title": "Anakart tamiri",
+          "href": "/services/drains/",
+          "image": "/repair/service-drains.webp",
+          "subs": [
+            {
+              "label": "Anakart arıza tespiti",
+              "href": "/services/drains/"
+            },
+            {
+              "label": "Açılmayan laptop",
+              "href": "/services/drains/"
+            },
+            {
+              "label": "Güç sorunu",
+              "href": "/services/drains/"
+            },
+            {
+              "label": "Kısa devre onarımı",
+              "href": "/services/drains/"
+            },
+            {
+              "label": "Şarj entegresi onarımı",
+              "href": "/services/drains/"
+            },
+            {
+              "label": "Anakart temizliği",
+              "href": "/services/drains/"
+            }
+          ]
+        },
+        {
+          "title": "Fan temizliği",
+          "href": "/services/carpentry/",
+          "image": "/repair/service-carpentry.webp",
+          "subs": [
+            {
+              "label": "Fan temizliği",
+              "href": "/services/carpentry/"
+            },
+            {
+              "label": "Aşırı ısınma",
+              "href": "/services/carpentry/"
+            },
+            {
+              "label": "Fan sesi",
+              "href": "/services/carpentry/"
+            },
+            {
+              "label": "Termal macun yenileme",
+              "href": "/services/carpentry/"
+            },
+            {
+              "label": "Hava kanalı temizliği",
+              "href": "/services/carpentry/"
+            },
+            {
+              "label": "Soğutma kontrolü",
+              "href": "/services/carpentry/"
+            }
+          ]
+        },
+        {
+          "title": "Şarj sorunu",
+          "href": "/services/roofing/",
+          "image": "/repair/service-roofing.webp",
+          "subs": [
+            {
+              "label": "Şarj almıyor",
+              "href": "/services/roofing/"
+            },
+            {
+              "label": "Şarj kablosu kontrolü",
+              "href": "/services/roofing/"
+            },
+            {
+              "label": "Adaptör sorunu",
+              "href": "/services/roofing/"
+            },
+            {
+              "label": "Şarj soketi onarımı",
+              "href": "/services/roofing/"
+            },
+            {
+              "label": "Ani şarj kesilmesi",
+              "href": "/services/roofing/"
+            },
+            {
+              "label": "Batarya şarj olmuyor",
+              "href": "/services/roofing/"
+            }
+          ]
+        },
+        {
+          "title": "Görüntü sorunu",
+          "href": "/services/air-conditioning/",
+          "image": "/repair/service-air-conditioning.webp",
+          "subs": [
+            {
+              "label": "Ekran kararması",
+              "href": "/services/air-conditioning/"
+            },
+            {
+              "label": "Görüntü bozulması",
+              "href": "/services/air-conditioning/"
+            },
+            {
+              "label": "Renk sorunu",
+              "href": "/services/air-conditioning/"
+            },
+            {
+              "label": "Ekran donması",
+              "href": "/services/air-conditioning/"
+            },
+            {
+              "label": "Harici ekran testi",
+              "href": "/services/air-conditioning/"
+            },
+            {
+              "label": "Ekran kartı kontrolü",
+              "href": "/services/air-conditioning/"
+            }
+          ]
+        },
+        {
+          "title": "Aşırı ısınma",
+          "href": "/services/building/",
+          "image": "/repair/service-building.webp",
+          "subs": [
+            {
+              "label": "Laptop ısınıyor",
+              "href": "/services/building/"
+            },
+            {
+              "label": "Fan çalışmıyor",
+              "href": "/services/building/"
+            },
+            {
+              "label": "Termal bakım",
+              "href": "/services/building/"
+            },
+            {
+              "label": "Toz temizliği",
+              "href": "/services/building/"
+            },
+            {
+              "label": "İşlemci sıcaklığı kontrolü",
+              "href": "/services/building/"
+            },
+            {
+              "label": "Kapanma sorunu",
+              "href": "/services/building/"
+            }
+          ]
+        },
+        {
+          "title": "Tuş takımı",
+          "href": "/services/pest-control/",
+          "image": "/repair/service-pest-control.webp",
+          "subs": [
+            {
+              "label": "Tuş değişimi",
+              "href": "/services/pest-control/"
+            },
+            {
+              "label": "Tuş takımı temizliği",
+              "href": "/services/pest-control/"
+            },
+            {
+              "label": "Klavye testi",
+              "href": "/services/pest-control/"
+            },
+            {
+              "label": "Tuş sesi",
+              "href": "/services/pest-control/"
+            },
+            {
+              "label": "Tuş yayı sorunu",
+              "href": "/services/pest-control/"
+            },
+            {
+              "label": "Klavye bağlantısı",
+              "href": "/services/pest-control/"
+            }
+          ]
+        },
+        {
+          "title": "Güç sorunu",
+          "href": "/services/handyman/",
+          "image": "/repair/service-handyman.webp",
+          "subs": [
+            {
+              "label": "Laptop açılmıyor",
+              "href": "/services/handyman/"
+            },
+            {
+              "label": "Güç düğmesi sorunu",
+              "href": "/services/handyman/"
+            },
+            {
+              "label": "Anakart güç kontrolü",
+              "href": "/services/handyman/"
+            },
+            {
+              "label": "Şarj devresi",
+              "href": "/services/handyman/"
+            },
+            {
+              "label": "Kısa devre",
+              "href": "/services/handyman/"
+            },
+            {
+              "label": "Güç kablosu kontrolü",
+              "href": "/services/handyman/"
+            }
+          ]
+        },
+        {
+          "title": "Termal bakım",
+          "href": "/services/appliances/",
+          "image": "/repair/service-appliances.webp",
+          "subs": [
+            {
+              "label": "Termal macun",
+              "href": "/services/appliances/"
+            },
+            {
+              "label": "Fan temizliği",
+              "href": "/services/appliances/"
+            },
+            {
+              "label": "Soğutma bakımı",
+              "href": "/services/appliances/"
+            },
+            {
+              "label": "Toz temizliği",
+              "href": "/services/appliances/"
+            },
+            {
+              "label": "Sıcaklık testi",
+              "href": "/services/appliances/"
+            },
+            {
+              "label": "Performans kontrolü",
+              "href": "/services/appliances/"
+            }
+          ]
+        }
+      ]
+    },
+    "renovations": {
+      "items": [
+        {
+          "title": "Ekran değişimi",
+          "button": "Ekran için bilgi al",
+          "href": "/services/building/",
+          "image": "/repair/mega-kitchen.webp"
+        },
+        {
+          "title": "Batarya değişimi",
+          "button": "Batarya için bilgi al",
+          "href": "/services/building/",
+          "image": "/repair/mega-bathroom.webp"
+        },
+        {
+          "title": "Anakart tamiri",
+          "button": "Anakart için bilgi al",
+          "href": "/services/building/",
+          "image": "/repair/mega-renovation.webp"
+        }
+      ]
+    },
+    "landlords": {
+      "title": "İşletmelere Özel",
+      "text": "İş yerlerinizdeki laptop arızalarında hızlı onarım ve bakım için bize ulaşın. Beklenmedik arızalarda yanınızdayız.",
+      "quickLabel": "HIZLI BAĞLANTILAR",
+      "quicklinks": [
+        {
+          "label": "Ekran değişimi",
+          "href": "/services/heating/"
+        },
+        {
+          "label": "Batarya değişimi",
+          "href": "/services/heating/"
+        },
+        {
+          "label": "Klavye değişimi",
+          "href": "/services/electrics/"
+        },
+        {
+          "label": "Anakart tamiri",
+          "href": "/services/carpentry/"
+        },
+        {
+          "label": "Fan temizliği",
+          "href": "/services/heating/"
+        },
+        {
+          "label": "Şarj sorunu",
+          "href": "/services/electrics/"
+        },
+        {
+          "label": "Görüntü sorunu",
+          "href": "/services/plumbing/"
+        },
+        {
+          "label": "Termal bakım",
+          "href": "/services/pest-control/"
+        }
+      ],
+      "coreLabel": "TEMEL ONARIMLAR",
+      "corelinks": [
+        {
+          "label": "Ekran değişimi",
+          "href": "/services/plumbing/"
+        },
+        {
+          "label": "Batarya değişimi",
+          "href": "/services/heating/"
+        },
+        {
+          "label": "Klavye değişimi",
+          "href": "/services/electrics/"
+        },
+        {
+          "label": "Anakart tamiri",
+          "href": "/services/drains/"
+        },
+        {
+          "label": "Fan temizliği",
+          "href": "/services/carpentry/"
+        },
+        {
+          "label": "Şarj sorunu",
+          "href": "/services/roofing/"
+        },
+        {
+          "label": "Görüntü sorunu",
+          "href": "/services/air-conditioning/"
+        },
+        {
+          "label": "Aşırı ısınma",
+          "href": "/services/pest-control/"
+        },
+        {
+          "label": "Tuş takımı",
+          "href": "/services/handyman/"
+        }
+      ]
+    },
+    "commercial": {
+      "title": "Ticari Hizmetler",
+      "text": "Ofisler, mağazalar ve iş yerleri için laptop onarımı; arıza tespiti, parça değişimi ve bakım.",
+      "quickLabel": "TİCARİ HIZLI BAĞLANTILAR",
+      "quicklinks": [
+        {
+          "label": "İşletme laptop onarımı",
+          "href": "/contact/"
+        },
+        {
+          "label": "Ekran değişimi",
+          "href": "/services/heating/"
+        },
+        {
+          "label": "Batarya değişimi",
+          "href": "/services/electrics/"
+        },
+        {
+          "label": "Klavye değişimi",
+          "href": "/services/electrics/"
+        },
+        {
+          "label": "Anakart tamiri",
+          "href": "/contact/"
+        },
+        {
+          "label": "Fan temizliği",
+          "href": "/services/drains/"
+        },
+        {
+          "label": "Şarj sorunu",
+          "href": "/services/air-conditioning/"
+        },
+        {
+          "label": "Termal bakım",
+          "href": "/services/electrics/"
+        }
+      ],
+      "coreLabel": "TEMEL ONARIMLAR",
+      "corelinks": [
+        {
+          "label": "Ekran değişimi",
+          "href": "/services/plumbing/"
+        },
+        {
+          "label": "Batarya değişimi",
+          "href": "/services/heating/"
+        },
+        {
+          "label": "Klavye değişimi",
+          "href": "/services/electrics/"
+        },
+        {
+          "label": "Anakart tamiri",
+          "href": "/services/drains/"
+        },
+        {
+          "label": "Fan temizliği",
+          "href": "/services/air-conditioning/"
+        },
+        {
+          "label": "Şarj sorunu",
+          "href": "/services/building/"
+        },
+        {
+          "label": "Görüntü sorunu",
+          "href": "/services/pest-control/"
+        }
+      ]
+    },
+    "about": {
+      "title": "Hakkımızda",
+      "text": "Laptop Doktoru, laptop arızalarında hızlı ve güvenilir tamir çözümü sunar. Ekran, batarya, klavye, anakart ve fan sorunlarında bize ulaşabilirsiniz.",
+      "label": "FAYDALI BAĞLANTILAR",
+      "links": [
+        {
+          "label": "İletişim",
+          "href": "/contact/"
+        },
+        {
+          "label": "Adres",
+          "href": "/locations/"
+        },
+        {
+          "label": "Hakkımızda",
+          "href": "/about/"
+        },
+        {
+          "label": "Hizmetler",
+          "href": "/about/"
+        },
+        {
+          "label": "Sık Sorulanlar",
+          "href": "/about/"
+        },
+        {
+          "label": "Blog",
+          "href": "/blog/"
+        },
+        {
+          "label": "Videolar",
+          "href": "/about/"
+        }
+      ],
+      "image": "/repair/cta-help.webp",
+      "imageAlt": "Laptop Doktoru iletişim"
+    },
+    "allTrades": {
+      "title": "Tüm onarımlar tek yerde",
+      "text": "Laptop onarımlarının tamamı tek yerde. İhtiyacınız olan hizmeti seçin.",
+      "cta": "Tüm onarımları görün",
+      "items": [
+        {
+          "label": "Ekran değişimi",
+          "href": "/services/plumbing/",
+          "icon": "lucide:droplets"
+        },
+        {
+          "label": "Batarya değişimi",
+          "href": "/services/heating/",
+          "icon": "lucide:flame"
+        },
+        {
+          "label": "Klavye değişimi",
+          "href": "/services/electrics/",
+          "icon": "lucide:zap"
+        },
+        {
+          "label": "Anakart tamiri",
+          "href": "/services/drains/",
+          "icon": "lucide:waves"
+        },
+        {
+          "label": "Fan temizliği",
+          "href": "/services/carpentry/",
+          "icon": "lucide:hammer"
+        },
+        {
+          "label": "Şarj sorunu",
+          "href": "/services/roofing/",
+          "icon": "lucide:home"
+        },
+        {
+          "label": "Görüntü sorunu",
+          "href": "/services/air-conditioning/",
+          "icon": "lucide:wind"
+        },
+        {
+          "label": "Aşırı ısınma",
+          "href": "/services/building/",
+          "icon": "lucide:building-2"
+        },
+        {
+          "label": "Tuş takımı",
+          "href": "/services/pest-control/",
+          "icon": "lucide:bug"
+        },
+        {
+          "label": "Güç sorunu",
+          "href": "/services/handyman/",
+          "icon": "lucide:wrench"
+        },
+        {
+          "label": "Termal bakım",
+          "href": "/services/appliances/",
+          "icon": "lucide:washing-machine"
+        }
+      ]
+    }
+  },
+  "search": {
+    "title": "Ara",
+    "intro": "Hizmet, sayfa veya bilgi bulun.",
+    "placeholder": "Hizmetlerde arama yapın",
+    "label": "Sitede arama yapın",
+    "cta": "Ara",
+    "empty": "Bu aramayla eşleşen sonuç yok. \"Ekran\" veya \"batarya\" gibi bir arıza adı deneyin.",
+    "kindService": "Hizmet",
+    "kindArticle": "Bilgi"
+  },
+  "tagline": "Hadımköy'de hızlı ve güvenilir laptop tamiri.",
+  "common": {
+    "home": "Ana sayfa",
+    "services": "Hizmetler",
+    "allServices": "Tüm hizmetler",
+    "allOurServices": "Tüm hizmetlerimiz",
+    "repairsIn": "{place} bölgesinde tamir",
+    "inPlace": "{place} bölgesinde",
+    "allOf": "Tüm {service} hizmetleri",
+    "somethingElse": "Başka bir şey",
+    "prevReviews": "Önceki yorumlar",
+    "nextReviews": "Sonraki yorumlar",
+    "rating": "5 üzerinden {rating}",
+    "serviceIn": "{place} bölgesinde {service}"
+  }
+}

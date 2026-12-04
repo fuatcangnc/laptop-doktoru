@@ -1,0 +1,1143 @@
+{
+  "meta": {
+    "title": "Laptop Doktoru | Laptop Repair in Hadımköy, Istanbul",
+    "description": "Laptop Doktoru in Hadımköy, Istanbul. Screen, battery, keyboard, motherboard and fan repairs. Tell us the fault and book a repair.",
+    "locale": "en_GB"
+  },
+  "topbar": {
+    "notice": "Laptop repair in Hadımköy",
+    "hours": "Message us to book a repair"
+  },
+  "nav": {
+    "emergency": "Laptop Faults",
+    "repairs": "Screen Replacement",
+    "renovations": "Battery Replacement",
+    "landlords": "Keyboard Replacement",
+    "commercial": "Motherboard Repair",
+    "about": "About us",
+    "allTrades": "Fan Cleaning",
+    "openMenu": "Open menu",
+    "primary": "Primary"
+  },
+  "promo": {
+    "strong": "Laptop overheating or slow?",
+    "text": "Book a fan cleaning and check the fault before it gets worse"
+  },
+  "actions": {
+    "call": "Call us",
+    "booking": "Request a repair",
+    "viewServices": "View all repairs",
+    "readArticle": "Read article",
+    "viewAllArticles": "View all articles",
+    "subscribe": "Subscribe",
+    "contact": "Contact us",
+    "backHome": "Back to home",
+    "sendRequest": "Send request",
+    "whatsapp": "WhatsApp"
+  },
+  "hero": {
+    "title": "Laptop Doktoru.\nLaptop repair in Istanbul.",
+    "text": "Screen, battery, keyboard, motherboard and fan repairs.",
+    "image": "/repair/hero-desktop.webp",
+    "mobileImage": "/repair/hero-mobile.webp",
+    "formLabel": "What needs fixing?",
+    "formValue": "screen replacement",
+    "formCta": "Request a repair",
+    "features": [
+      {
+        "label": "Screen replacement"
+      },
+      {
+        "label": "Battery replacement"
+      },
+      {
+        "label": "Motherboard repair"
+      },
+      {
+        "label": "Fan cleaning"
+      }
+    ]
+  },
+  "services": {
+    "label": "OUR SERVICES",
+    "title": "Laptop repairs we handle",
+    "intro": "Screens, batteries, keyboards, motherboards and fans, all in one place in Hadımköy.",
+    "explore": "Explore",
+    "empty": "Not sure which repair you need?",
+    "emptyCta": "Message us",
+    "badge": "Service",
+    "whatWeDo": "What we do",
+    "whatToExpect": "What to expect",
+    "bookTitle": "Book a repair",
+    "bookText": "Tell us the laptop model and the fault. We will confirm the repair and next step."
+  },
+  "emergency": {
+    "title": "Laptop not starting? Tell us what happened",
+    "text": "Describe the fault and we will confirm the repair. Message us to",
+    "textStrong": "book a repair.",
+    "image": "/repair/cta-van.webp",
+    "imageAlt": "Laptop repair in Istanbul"
+  },
+  "testimonials": {
+    "label": "REVIEWS",
+    "title": "Customer reviews",
+    "intro": "We are building our reviews.",
+    "introStrong": "Real repairs",
+    "introAfter": "Check back soon for customer feedback.",
+    "items": []
+  },
+  "stats": {
+    "title": "Simple steps, clear repairs.",
+    "items": [
+      {
+        "value": "5",
+        "text": "Repair services: screen, battery, keyboard, motherboard and fan.",
+        "image": "/repair/stats-tools.webp"
+      },
+      {
+        "value": "4",
+        "text": "Steps from fault report to repaired laptop.",
+        "image": "/repair/stats-van.webp"
+      },
+      {
+        "value": "1",
+        "text": "One place in Hadımköy for laptop repairs.",
+        "image": "/repair/stats-engineer.webp"
+      }
+    ],
+    "accreditations": [
+      {
+        "name": "Screens",
+        "note": "Replacement"
+      },
+      {
+        "name": "Batteries",
+        "note": "Replacement"
+      },
+      {
+        "name": "Keyboards",
+        "note": "Replacement"
+      },
+      {
+        "name": "Motherboards",
+        "note": "Repair"
+      },
+      {
+        "name": "Fans",
+        "note": "Cleaning"
+      },
+      {
+        "name": "Laptops",
+        "note": "All repairs"
+      }
+    ]
+  },
+  "locations": {
+    "wordmark": "Laptop repair\nHadımköy",
+    "title": "Areas we serve",
+    "text": "Book a repair in Hadımköy or",
+    "linkLabel": "see our location",
+    "linkHref": "/locations/",
+    "placeholder": "Enter your district",
+    "cta": "Search",
+    "image": "/repair/london-van.webp",
+    "imageAlt": "Laptop Doktoru in Hadımköy, Istanbul",
+    "badge": "Service area",
+    "intro": "Find us in Hadımköy, Istanbul. Send the laptop model and fault to arrange a repair.",
+    "areas": "Hadımköy",
+    "servicesIn": "Laptop repairs for {place}",
+    "whereWeOffer": "Where we offer {service}",
+    "faq": "Frequently asked questions",
+    "directions": "Directions & local details",
+    "all": "View all areas",
+    "postcode": "Enter your district",
+    "search": "Search",
+    "bandTitle": "Serving Hadımköy, Istanbul"
+  },
+  "why": {
+    "eyebrow": "WHY CHOOSE LAPTOP DOKTORU",
+    "title": "Clear repairs, one place",
+    "items": [
+      {
+        "title": "Clear diagnosis",
+        "text": "We check the fault first so you know which repair is needed.",
+        "image": "/repair/why-247.webp"
+      },
+      {
+        "title": "Parts replacement",
+        "text": "Screen, battery and keyboard replacement with the right part for your laptop.",
+        "image": "/repair/why-response.webp"
+      },
+      {
+        "title": "Motherboard repair",
+        "text": "Board-level faults diagnosed and repaired where possible.",
+        "image": "/repair/why-experience.webp"
+      },
+      {
+        "title": "Fan cleaning",
+        "text": "Dust and heat build-up cleaned out to help your laptop run cooler.",
+        "image": "/repair/why-prices.webp"
+      }
+    ]
+  },
+  "offer": {
+    "title": "Screen cracked or battery failing?",
+    "text": "Tell us the laptop model and the fault. We will confirm whether replacement is the right fix.",
+    "note": "Repair subject to diagnosis.",
+    "cta": "REQUEST A REPAIR",
+    "badgeTop": "LAPTOP",
+    "badgeBig": "FIX",
+    "badgeBottom": "HERE",
+    "image": "/repair/offer-bathroom.webp",
+    "imageAlt": "A laptop ready for repair"
+  },
+  "blog": {
+    "title": "Laptop care advice",
+    "text": "Tips on screens, batteries, keyboards, motherboards and fans.",
+    "cta": "View all articles",
+    "read": "Read article",
+    "readTime": "min read",
+    "empty": "No articles yet."
+  },
+  "finalCta": {
+    "title": "Laptop trouble? We're here to help",
+    "text": "Tell us the fault and we will confirm the repair. Message us to",
+    "textStrong": "book a repair.",
+    "image": "/repair/cta-help.webp",
+    "imageAlt": "Laptop repair advice in Hadımköy"
+  },
+  "contact": {
+    "label": "CONTACT",
+    "title": "Book a laptop repair",
+    "intro": "Tell us the laptop model and the fault. We will confirm the repair and next step.",
+    "form": {
+      "name": "Your name",
+      "phone": "Phone number",
+      "email": "Email address",
+      "postcode": "District",
+      "service": "Which repair do you need?",
+      "message": "Tell us the laptop model and fault",
+      "submit": "Send request",
+      "note": "We only use these details to arrange your repair."
+    },
+    "details": [
+      {
+        "label": "Contact",
+        "value": "Use the request form"
+      },
+      {
+        "label": "Location",
+        "value": "Hadımköy, Istanbul"
+      },
+      {
+        "label": "Service",
+        "value": "Laptop repair"
+      },
+      {
+        "label": "Booking",
+        "value": "We confirm the repair and next step"
+      }
+    ]
+  },
+  "about": {
+    "label": "ABOUT US",
+    "title": "Laptop repair in Istanbul",
+    "intro": "Laptop Doktoru fixes laptop faults fast and reliably. Screen, battery, keyboard, motherboard and fan work, all handled in one place in Hadımköy. You tell us the problem, we check the device and explain what needs doing before we start.",
+    "image": "/repair/why-247.webp",
+    "imageAlt": "A Laptop Doktoru technician checking a laptop",
+    "values": [
+      {
+        "title": "One workshop, every laptop fault",
+        "text": "Screen, battery, keyboard, motherboard and fan cleaning under one roof, so you are not sent from one shop to another for one repair."
+      },
+      {
+        "title": "Checked before we start",
+        "text": "We look at the laptop, tell you what is wrong and what the repair involves. No work begins until you agree."
+      },
+      {
+        "title": "Careful with your device",
+        "text": "Your laptop is opened on a clean bench, handled with care and returned as you brought it. We work on machines used for study, work and business every day."
+      }
+    ],
+    "numbers": [
+      {
+        "value": "7",
+        "text": "Days a week we take in laptops"
+      },
+      {
+        "value": "5",
+        "text": "Repair services under one roof"
+      },
+      {
+        "value": "4",
+        "text": "Steps from drop-off to pickup"
+      },
+      {
+        "value": "1",
+        "text": "Workshop in Hadımköy"
+      }
+    ]
+  },
+  "pages": {
+    "services": {
+      "label": "OUR SERVICES",
+      "title": "Laptop repairs, all in one place",
+      "intro": "Every repair is done by our own technicians, not passed on to someone else. Pick a service to see what is covered and how the repair works."
+    },
+    "blog": {
+      "label": "NEWS",
+      "title": "News and updates",
+      "intro": "Laptop care advice from the people who do the repairs."
+    },
+    "about": {
+      "label": "ABOUT US",
+      "title": "About Laptop Doktoru",
+      "intro": "A laptop repair workshop built on doing the job properly."
+    },
+    "contact": {
+      "label": "CONTACT",
+      "title": "Contact us",
+      "intro": "Call, email or send the form and we will get back to you."
+    },
+    "search": {
+      "label": "SEARCH",
+      "title": "Search",
+      "intro": "Find a repair, a guide or a page."
+    },
+    "locations": {
+      "label": "SERVICE AREA",
+      "title": "Where we are",
+      "intro": "Our workshop in Hadımköy, Istanbul."
+    }
+  },
+  "footer": {
+    "newsletterTitle": "Sign up to get the latest news, updates and offers",
+    "emailPlaceholder": "Email address",
+    "subscribe": "Subscribe",
+    "address": "Laptop Doktoru\nHadımköy\nIstanbul",
+    "columns": [
+      {
+        "title": "Common Repairs",
+        "links": [
+          {
+            "label": "Laptop Screen Repair",
+            "href": "/services/plumbing/"
+          },
+          {
+            "label": "Battery Replacement",
+            "href": "/services/drains/"
+          },
+          {
+            "label": "Keyboard Replacement",
+            "href": "/services/heating/"
+          },
+          {
+            "label": "Motherboard Repair",
+            "href": "/services/heating/"
+          },
+          {
+            "label": "Fan Cleaning",
+            "href": "/services/roofing/"
+          },
+          {
+            "label": "All Repairs",
+            "href": "/services/"
+          }
+        ]
+      },
+      {
+        "title": "Our Services",
+        "links": [
+          {
+            "label": "Screen Replacement",
+            "href": "/services/plumbing/"
+          },
+          {
+            "label": "Battery Replacement",
+            "href": "/services/heating/"
+          },
+          {
+            "label": "Keyboard Replacement",
+            "href": "/services/electrics/"
+          },
+          {
+            "label": "Motherboard Repair",
+            "href": "/services/drains/"
+          },
+          {
+            "label": "Fan Cleaning",
+            "href": "/services/carpentry/"
+          },
+          {
+            "label": "Screen Replacement",
+            "href": "/services/roofing/"
+          },
+          {
+            "label": "Battery Replacement",
+            "href": "/services/appliances/"
+          },
+          {
+            "label": "Fan Cleaning",
+            "href": "/services/air-conditioning/"
+          },
+          {
+            "label": "Motherboard Repair",
+            "href": "/services/building/"
+          },
+          {
+            "label": "Keyboard Replacement",
+            "href": "/services/handyman/"
+          },
+          {
+            "label": "All Repairs",
+            "href": "/services/pest-control/"
+          }
+        ]
+      },
+      {
+        "title": "Useful Links",
+        "links": [
+          {
+            "label": "Contact Us",
+            "href": "/contact/"
+          },
+          {
+            "label": "About Us",
+            "href": "/about/"
+          },
+          {
+            "label": "News and Updates",
+            "href": "/blog/"
+          },
+          {
+            "label": "How It Works",
+            "href": "/about/"
+          },
+          {
+            "label": "Repair Enquiries",
+            "href": "/contact/"
+          },
+          {
+            "label": "Customer Services",
+            "href": "/contact/"
+          },
+          {
+            "label": "Where We Are",
+            "href": "/locations/"
+          },
+          {
+            "label": "All Services",
+            "href": "/services/"
+          }
+        ]
+      }
+    ],
+    "rights": "All Rights Reserved.",
+    "company": "Laptop Doktoru | Hadımköy, Istanbul",
+    "network": "Part of"
+  },
+  "notFound": {
+    "title": "This page has a broken screen",
+    "text": "The page you were looking for is not here. It may have moved, or the link may be out of date.",
+    "home": "Back to the home page"
+  },
+  "mega": {
+    "emergency": {
+      "title": "Laptop not starting?",
+      "text": "Call now before the fault spreads. Tell us what happened and bring it in — most laptops get a first check the same day in Hadımköy.",
+      "callLabel": "Call us 7 days a week",
+      "image": "/repair/cta-help.webp",
+      "imageAlt": "An advisor taking a laptop repair call",
+      "items": [
+        {
+          "label": "Screen fault",
+          "href": "/services/plumbing/",
+          "icon": "lucide:droplets"
+        },
+        {
+          "label": "Battery fault",
+          "href": "/services/heating/",
+          "icon": "lucide:flame"
+        },
+        {
+          "label": "Keyboard fault",
+          "href": "/services/heating/",
+          "icon": "lucide:thermometer"
+        },
+        {
+          "label": "Motherboard fault",
+          "href": "/services/electrics/",
+          "icon": "lucide:zap"
+        },
+        {
+          "label": "Overheating",
+          "href": "/services/drains/",
+          "icon": "lucide:waves"
+        },
+        {
+          "label": "Charging problem",
+          "href": "/services/roofing/",
+          "icon": "lucide:home"
+        },
+        {
+          "label": "Liquid damage",
+          "href": "/services/pest-control/",
+          "icon": "lucide:bug"
+        }
+      ]
+    },
+    "repairs": {
+      "label": "CORE SERVICES",
+      "cta": "Talk to a technician",
+      "services": [
+        {
+          "title": "Screen replacement",
+          "href": "/services/plumbing/",
+          "image": "/repair/service-plumbing.webp",
+          "subs": [
+            {
+              "label": "Cracked screen replacement",
+              "href": "/services/plumbing/"
+            },
+            {
+              "label": "Lines and dead pixels",
+              "href": "/services/plumbing/"
+            },
+            {
+              "label": "Black screen diagnosis",
+              "href": "/services/plumbing/"
+            },
+            {
+              "label": "Screen cable (flex) replacement",
+              "href": "/services/plumbing/"
+            },
+            {
+              "label": "Hinge repair",
+              "href": "/services/plumbing/"
+            },
+            {
+              "label": "Touch panel repair",
+              "href": "/services/plumbing/"
+            },
+            {
+              "label": "Matte or glossy panel choice",
+              "href": "/services/plumbing/"
+            },
+            {
+              "label": "Flickering and dimming",
+              "href": "/services/plumbing/"
+            },
+            {
+              "label": "Check after replacement",
+              "href": "/services/plumbing/"
+            }
+          ]
+        },
+        {
+          "title": "Battery replacement",
+          "href": "/services/heating/",
+          "image": "/repair/service-heating.webp",
+          "subs": [
+            {
+              "label": "Battery replacement",
+              "href": "/services/heating/"
+            },
+            {
+              "label": "Not charging",
+              "href": "/services/heating/"
+            },
+            {
+              "label": "Charger and cable test",
+              "href": "/services/heating/"
+            },
+            {
+              "label": "Battery health check",
+              "href": "/services/heating/"
+            },
+            {
+              "label": "Sudden shutdowns",
+              "href": "/services/heating/"
+            },
+            {
+              "label": "Running time test",
+              "href": "/services/heating/"
+            }
+          ]
+        },
+        {
+          "title": "Keyboard replacement",
+          "href": "/services/electrics/",
+          "image": "/repair/service-electrics.webp",
+          "subs": [
+            {
+              "label": "Keyboard replacement",
+              "href": "/services/electrics/"
+            },
+            {
+              "label": "Single key repair",
+              "href": "/services/electrics/"
+            },
+            {
+              "label": "Keyboard backlight",
+              "href": "/services/electrics/"
+            },
+            {
+              "label": "Keys not responding",
+              "href": "/services/electrics/"
+            },
+            {
+              "label": "Liquid on the keyboard",
+              "href": "/services/electrics/"
+            },
+            {
+              "label": "Keyboard test",
+              "href": "/services/electrics/"
+            }
+          ]
+        },
+        {
+          "title": "Motherboard repair",
+          "href": "/services/drains/",
+          "image": "/repair/service-drains.webp",
+          "subs": [
+            {
+              "label": "Motherboard repair",
+              "href": "/services/drains/"
+            },
+            {
+              "label": "Power circuit faults",
+              "href": "/services/drains/"
+            },
+            {
+              "label": "Charging chip replacement",
+              "href": "/services/drains/"
+            },
+            {
+              "label": "Soldering and component work",
+              "href": "/services/drains/"
+            },
+            {
+              "label": "Laptop won't turn on",
+              "href": "/services/drains/"
+            },
+            {
+              "label": "Check after repair",
+              "href": "/services/drains/"
+            }
+          ]
+        },
+        {
+          "title": "Fan cleaning",
+          "href": "/services/carpentry/",
+          "image": "/repair/service-carpentry.webp",
+          "subs": [
+            {
+              "label": "Fan cleaning",
+              "href": "/services/carpentry/"
+            },
+            {
+              "label": "Air duct cleaning",
+              "href": "/services/carpentry/"
+            },
+            {
+              "label": "Fan replacement",
+              "href": "/services/carpentry/"
+            },
+            {
+              "label": "Fan noise and vibration",
+              "href": "/services/carpentry/"
+            },
+            {
+              "label": "High fan speed",
+              "href": "/services/carpentry/"
+            },
+            {
+              "label": "Cooling test",
+              "href": "/services/carpentry/"
+            }
+          ]
+        },
+        {
+          "title": "Screen cable & hinges",
+          "href": "/services/roofing/",
+          "image": "/repair/service-roofing.webp",
+          "subs": [
+            {
+              "label": "Screen cable (flex) replacement",
+              "href": "/services/roofing/"
+            },
+            {
+              "label": "Hinge repair",
+              "href": "/services/roofing/"
+            },
+            {
+              "label": "Lid replacement",
+              "href": "/services/roofing/"
+            },
+            {
+              "label": "No image on screen",
+              "href": "/services/roofing/"
+            },
+            {
+              "label": "Screen flicker",
+              "href": "/services/roofing/"
+            },
+            {
+              "label": "Lid angle adjustment",
+              "href": "/services/roofing/"
+            }
+          ]
+        },
+        {
+          "title": "Charging port repair",
+          "href": "/services/air-conditioning/",
+          "image": "/repair/service-air-conditioning.webp",
+          "subs": [
+            {
+              "label": "Charging port replacement",
+              "href": "/services/air-conditioning/"
+            },
+            {
+              "label": "Not charging",
+              "href": "/services/air-conditioning/"
+            },
+            {
+              "label": "Charger and cable test",
+              "href": "/services/air-conditioning/"
+            },
+            {
+              "label": "Power jack repair",
+              "href": "/services/air-conditioning/"
+            },
+            {
+              "label": "Sudden shutdowns",
+              "href": "/services/air-conditioning/"
+            },
+            {
+              "label": "Charging light check",
+              "href": "/services/air-conditioning/"
+            }
+          ]
+        },
+        {
+          "title": "Thermal paste renewal",
+          "href": "/services/building/",
+          "image": "/repair/service-building.webp",
+          "subs": [
+            {
+              "label": "Thermal paste renewal",
+              "href": "/services/building/"
+            },
+            {
+              "label": "CPU and GPU service",
+              "href": "/services/building/"
+            },
+            {
+              "label": "Temperature test",
+              "href": "/services/building/"
+            },
+            {
+              "label": "Fan duct cleaning",
+              "href": "/services/building/"
+            },
+            {
+              "label": "Slow performance check",
+              "href": "/services/building/"
+            },
+            {
+              "label": "Quiet running check",
+              "href": "/services/building/"
+            }
+          ]
+        },
+        {
+          "title": "Liquid damage repair",
+          "href": "/services/pest-control/",
+          "image": "/repair/service-pest-control.webp",
+          "subs": [
+            {
+              "label": "Liquid spill cleaning",
+              "href": "/services/pest-control/"
+            },
+            {
+              "label": "Board drying and repair",
+              "href": "/services/pest-control/"
+            },
+            {
+              "label": "Corrosion cleaning",
+              "href": "/services/pest-control/"
+            },
+            {
+              "label": "Keyboard check",
+              "href": "/services/pest-control/"
+            },
+            {
+              "label": "First check after the spill",
+              "href": "/services/pest-control/"
+            },
+            {
+              "label": "Test after repair",
+              "href": "/services/pest-control/"
+            }
+          ]
+        },
+        {
+          "title": "Overheating & fan noise",
+          "href": "/services/handyman/",
+          "image": "/repair/service-handyman.webp",
+          "subs": [
+            {
+              "label": "Fan noise and vibration",
+              "href": "/services/handyman/"
+            },
+            {
+              "label": "Overheating",
+              "href": "/services/handyman/"
+            },
+            {
+              "label": "Fan replacement",
+              "href": "/services/handyman/"
+            },
+            {
+              "label": "Air duct cleaning",
+              "href": "/services/handyman/"
+            },
+            {
+              "label": "High fan speed",
+              "href": "/services/handyman/"
+            },
+            {
+              "label": "Cooling test",
+              "href": "/services/handyman/"
+            }
+          ]
+        },
+        {
+          "title": "Diagnosis",
+          "href": "/services/appliances/",
+          "image": "/repair/service-appliances.webp",
+          "subs": [
+            {
+              "label": "Fault diagnosis",
+              "href": "/services/appliances/"
+            },
+            {
+              "label": "Laptop won't turn on",
+              "href": "/services/appliances/"
+            },
+            {
+              "label": "Blue screen and freezes",
+              "href": "/services/appliances/"
+            },
+            {
+              "label": "Slow laptop check",
+              "href": "/services/appliances/"
+            },
+            {
+              "label": "Talk through before repair",
+              "href": "/services/appliances/"
+            },
+            {
+              "label": "Test after repair",
+              "href": "/services/appliances/"
+            }
+          ]
+        }
+      ]
+    },
+    "renovations": {
+      "items": [
+        {
+          "title": "Screen and keyboard",
+          "button": "Book screen repair",
+          "href": "/services/building/",
+          "image": "/repair/mega-kitchen.webp"
+        },
+        {
+          "title": "Battery and charging",
+          "button": "Book battery repair",
+          "href": "/services/building/",
+          "image": "/repair/mega-bathroom.webp"
+        },
+        {
+          "title": "Motherboard and cooling",
+          "button": "Book board repair",
+          "href": "/services/building/",
+          "image": "/repair/mega-renovation.webp"
+        }
+      ]
+    },
+    "landlords": {
+      "title": "Office laptop service",
+      "text": "Keep work laptops running, avoid downtime and get a fault looked at before it stops a whole team. We work with offices in Hadımköy and around Istanbul.",
+      "quickLabel": "OFFICE QUICKLINKS",
+      "quicklinks": [
+        {
+          "label": "Battery replacement",
+          "href": "/services/heating/"
+        },
+        {
+          "label": "Charging port repair",
+          "href": "/services/heating/"
+        },
+        {
+          "label": "Screen replacement",
+          "href": "/services/electrics/"
+        },
+        {
+          "label": "Keyboard replacement",
+          "href": "/services/carpentry/"
+        },
+        {
+          "label": "Fan cleaning",
+          "href": "/services/heating/"
+        },
+        {
+          "label": "Overheating check",
+          "href": "/services/electrics/"
+        },
+        {
+          "label": "Motherboard repair",
+          "href": "/services/plumbing/"
+        },
+        {
+          "label": "Liquid damage",
+          "href": "/services/pest-control/"
+        }
+      ],
+      "coreLabel": "CORE SERVICES",
+      "corelinks": [
+        {
+          "label": "Screen replacement",
+          "href": "/services/plumbing/"
+        },
+        {
+          "label": "Battery replacement",
+          "href": "/services/heating/"
+        },
+        {
+          "label": "Keyboard replacement",
+          "href": "/services/electrics/"
+        },
+        {
+          "label": "Motherboard repair",
+          "href": "/services/drains/"
+        },
+        {
+          "label": "Fan cleaning",
+          "href": "/services/carpentry/"
+        },
+        {
+          "label": "Screen cable & hinges",
+          "href": "/services/roofing/"
+        },
+        {
+          "label": "Charging port repair",
+          "href": "/services/air-conditioning/"
+        },
+        {
+          "label": "Liquid damage repair",
+          "href": "/services/pest-control/"
+        },
+        {
+          "label": "Diagnosis",
+          "href": "/services/handyman/"
+        }
+      ]
+    },
+    "commercial": {
+      "title": "Business & office laptops",
+      "text": "Repairs for offices, shops and studios in Hadımköy and around Istanbul. Bring one laptop in, or ask us to look at the whole fleet.",
+      "quickLabel": "OFFICE QUICKLINKS",
+      "quicklinks": [
+        {
+          "label": "Screen replacement",
+          "href": "/contact/"
+        },
+        {
+          "label": "Battery replacement",
+          "href": "/services/heating/"
+        },
+        {
+          "label": "Keyboard replacement",
+          "href": "/services/electrics/"
+        },
+        {
+          "label": "Motherboard repair",
+          "href": "/services/electrics/"
+        },
+        {
+          "label": "Fan cleaning",
+          "href": "/contact/"
+        },
+        {
+          "label": "Overheating check",
+          "href": "/services/drains/"
+        },
+        {
+          "label": "Charging port repair",
+          "href": "/services/air-conditioning/"
+        },
+        {
+          "label": "Liquid damage repair",
+          "href": "/services/electrics/"
+        }
+      ],
+      "coreLabel": "CORE SERVICES",
+      "corelinks": [
+        {
+          "label": "Screen replacement",
+          "href": "/services/plumbing/"
+        },
+        {
+          "label": "Battery replacement",
+          "href": "/services/heating/"
+        },
+        {
+          "label": "Keyboard replacement",
+          "href": "/services/electrics/"
+        },
+        {
+          "label": "Motherboard repair",
+          "href": "/services/drains/"
+        },
+        {
+          "label": "Fan cleaning",
+          "href": "/services/air-conditioning/"
+        },
+        {
+          "label": "Thermal paste renewal",
+          "href": "/services/building/"
+        },
+        {
+          "label": "Diagnosis",
+          "href": "/services/pest-control/"
+        }
+      ]
+    },
+    "about": {
+      "title": "About us",
+      "text": "Laptop Doktoru repairs laptops in Hadımköy, Istanbul. Screens, batteries, keyboards, motherboards and cooling. We look at the fault first and tell you what it needs before any work starts.",
+      "label": "USEFUL LINKS",
+      "links": [
+        {
+          "label": "Contact us",
+          "href": "/contact/"
+        },
+        {
+          "label": "Where we are",
+          "href": "/locations/"
+        },
+        {
+          "label": "Work with us",
+          "href": "/about/"
+        },
+        {
+          "label": "Partner with us",
+          "href": "/about/"
+        },
+        {
+          "label": "About us",
+          "href": "/about/"
+        },
+        {
+          "label": "News & updates",
+          "href": "/blog/"
+        },
+        {
+          "label": "Videos",
+          "href": "/about/"
+        }
+      ],
+      "image": "/repair/cta-help.webp",
+      "imageAlt": "A technician answering a laptop repair call"
+    },
+    "allTrades": {
+      "title": "Five repairs, one workshop",
+      "text": "Screens, batteries, keyboards, motherboards, cooling. Pick what is wrong.",
+      "cta": "View all our repairs",
+      "items": [
+        {
+          "label": "Screen replacement",
+          "href": "/services/plumbing/",
+          "icon": "lucide:droplets"
+        },
+        {
+          "label": "Battery replacement",
+          "href": "/services/heating/",
+          "icon": "lucide:flame"
+        },
+        {
+          "label": "Keyboard replacement",
+          "href": "/services/electrics/",
+          "icon": "lucide:zap"
+        },
+        {
+          "label": "Motherboard repair",
+          "href": "/services/drains/",
+          "icon": "lucide:waves"
+        },
+        {
+          "label": "Fan cleaning",
+          "href": "/services/carpentry/",
+          "icon": "lucide:hammer"
+        },
+        {
+          "label": "Screen cable & hinges",
+          "href": "/services/roofing/",
+          "icon": "lucide:home"
+        },
+        {
+          "label": "Charging port repair",
+          "href": "/services/air-conditioning/",
+          "icon": "lucide:wind"
+        },
+        {
+          "label": "Thermal paste renewal",
+          "href": "/services/building/",
+          "icon": "lucide:building-2"
+        },
+        {
+          "label": "Liquid damage repair",
+          "href": "/services/pest-control/",
+          "icon": "lucide:bug"
+        },
+        {
+          "label": "Overheating check",
+          "href": "/services/handyman/",
+          "icon": "lucide:wrench"
+        },
+        {
+          "label": "Diagnosis",
+          "href": "/services/appliances/",
+          "icon": "lucide:washing-machine"
+        }
+      ]
+    }
+  },
+  "search": {
+    "title": "Search",
+    "intro": "Find a repair service or a page.",
+    "placeholder": "Search repairs and pages",
+    "label": "Search the site",
+    "cta": "Search",
+    "empty": "Nothing matched that search. Try a part, like “battery” or “keyboard”.",
+    "kindService": "Service",
+    "kindArticle": "Page"
+  },
+  "tagline": "Fast, reliable laptop repair in Istanbul Hadımköy.",
+  "common": {
+    "home": "Home",
+    "services": "Services",
+    "allServices": "All services",
+    "allOurServices": "All our services",
+    "repairsIn": "Laptop repairs in {place}",
+    "inPlace": "in {place}",
+    "allOf": "All {service}",
+    "somethingElse": "Something else",
+    "prevReviews": "Previous reviews",
+    "nextReviews": "Next reviews",
+    "rating": "{rating} out of 5",
+    "serviceIn": "{service} in {place}"
+  }
+}
